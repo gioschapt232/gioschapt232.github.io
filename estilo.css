@@ -1,0 +1,14 @@
+:root{--fondo:#09090A;--tarjeta:#121214;--oro:#E8B53A;--texto:#EDEDEF;--gris:#A1A1AA}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--texto);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 20px 64px}
+h1,h2,.marca{font-family:"Space Grotesk",Inter,system-ui,sans-serif;line-height:1.2}
+.marca{color:var(--oro);font-weight:700;font-size:22px;text-decoration:none}
+h1{font-size:34px;margin:36px 0 12px}
+h2{font-size:20px;margin:32px 0 8px}
+p,li{color:var(--gris)}
+a{color:var(--oro)}
+.tarjeta{background:var(--tarjeta);border-radius:16px;padding:20px 22px;margin:16px 0}
+.tarjeta p{margin:6px 0 0}
+.tarjeta strong{color:var(--texto)}
+footer{margin-top:48px;font-size:14px;color:var(--gris)}
